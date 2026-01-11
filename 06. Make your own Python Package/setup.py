@@ -1,27 +1,28 @@
 import setuptools
 
-with open("Readme.md") as fp:
-    long_description = fp.read()    
+# Read the long description from Readme.md
+with open("Readme.md", "r", encoding="utf-8") as fh:
+    long_description = fh.read()
 
-with open("Requirements.txt") as fp:
-    long_description = fp.read()     
+# Read the requirements from Requirements.txt
+with open("Requirements.txt", "r", encoding="utf-8") as fh:
+    requirements = fh.read().splitlines()
 
 setuptools.setup(
-
-    name='preprocess_talkie',
-    include_package_data=True,
-    version='0.1',
-    author='Laxmi Kant',
-    author_email ='udemy@kgptalkie.com',
-    description= 'This is a text preprocessing package',
-    long_description= long_description,
+    name='preprocess_talkie', # Use this name when importing
+    version='0.0.1',
+    author='Pranjal',
+    author_email='pranjalmay2005@gmail.com',
+    description='This is a text preprocessing package',
+    long_description=long_description,
     long_description_content_type='text/markdown',
-    packages= setuptools.find_packages(),
+    packages=setuptools.find_packages(),
+    include_package_data=True, # Required to include JSON data
     classifiers=[
         "Programming Language :: Python :: 3",
         "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
-    ]
-    pyhton_requires='>=3.7',
-    install_requires= requirements
-)        
+    ],
+    python_requires='>=3.6',
+    install_requires=requirements, # Uncommented to fix missing dependencies
+)

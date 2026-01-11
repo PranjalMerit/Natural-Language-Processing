@@ -1,0 +1,11 @@
+LICENSE
+MANIFEST.in
+setup.py
+preprocess_talkie/__init__.py
+preprocess_talkie/text_preprocess.py
+preprocess_talkie.egg-info/PKG-INFO
+preprocess_talkie.egg-info/SOURCES.txt
+preprocess_talkie.egg-info/dependency_links.txt
+preprocess_talkie.egg-info/requires.txt
+preprocess_talkie.egg-info/top_level.txt
+preprocess_talkie/data/Contraction.json

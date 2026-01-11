@@ -1,0 +1,5 @@
+spacy>=3.8.0
+nltk>=3.9.1
+beautifulsoup4>=4.12.0
+textblob>=0.18.0
+PrettyTable>=3.17.0
